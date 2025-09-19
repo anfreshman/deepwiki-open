@@ -19,7 +19,7 @@
 ## ✨ Tính năng
 
 - **Tạo Tài liệu tức thì**: Biến bất kỳ Repository GitHub, GitLab hoặc BitBucket nào thành wiki chỉ trong vài giây
-- **Hỗ trợ Private Repository**: Truy cập Private Repository một cách an toàn với personal access tokens
+- **Hỗ trợ Private Repository**: Truy cập Private Repository một cách an toàn với personal access tokens và hỗ trợ cấu hình tên miền tùy chỉnh
 - **Phân tích thông minh**: Hiểu cấu trúc và mối quan hệ của source codes nhờ AI
 - **Tự động tạo Sơ đồ**: Tự động tạo sơ đồ Mermaid để trực quan hóa kiến trúc và luồng dữ liệu
 - **Dễ dàng thao tác**:Giao diện wiki đơn giản, trực quan để khám phá

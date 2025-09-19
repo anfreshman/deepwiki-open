@@ -20,7 +20,7 @@
 ## ✨ Fonctionnalités
 
 - **Documentation instantanée** : Transforme un dépôt GitHub, GitLab ou Bitbucket en wiki en quelques secondes
-- **Support des dépôts privés** : Accès sécurisé avec jetons d’accès personnels
+- **Support des dépôts privés** : Accès sécurisé avec jetons d'accès personnels et support pour les configurations de domaine personnalisé
 - **Analyse intelligente** : Compréhension de la structure et des relations du code via l’IA
 - **Diagrammes élégants** : Diagrammes Mermaid automatiques pour visualiser l’architecture et les flux de données
 - **Navigation facile** : Interface simple et intuitive

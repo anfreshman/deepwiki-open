@@ -19,7 +19,7 @@
 ## ✨ Recursos
 
 - **Documentação Instantânea**: Transforme qualquer repositório GitHub, GitLab ou BitBucket em uma wiki em segundos
-- **Suporte a Repositórios Privados**: Acesse repositórios privados com segurança usando tokens de acesso pessoal
+- **Suporte a Repositórios Privados**: Acesse repositórios privados com segurança usando tokens de acesso pessoal e suporte para configurações de domínio personalizado
 - **Análise Inteligente**: Compreensão da estrutura e relacionamentos do código com IA
 - **Diagramas Bonitos**: Diagramas Mermaid automáticos para visualizar arquitetura e fluxo de dados
 - **Navegação Fácil**: Interface simples e intuitiva para explorar a wiki

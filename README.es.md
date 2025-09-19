@@ -19,7 +19,7 @@
 ## ✨ Características
 
 - **Documentación Instantánea**: Convierte cualquier repositorio de GitHub, GitLab o BitBucket en una wiki en segundos
-- **Soporte para Repositorios Privados**: Accede de forma segura a repositorios privados con tokens de acceso personal
+- **Soporte para Repositorios Privados**: Accede de forma segura a repositorios privados con tokens de acceso personal y soporte para configuraciones de dominio personalizado
 - **Análisis Inteligente**: Comprensión de la estructura y relaciones del código impulsada por IA
 - **Diagramas Hermosos**: Diagramas Mermaid automáticos para visualizar la arquitectura y el flujo de datos
 - **Navegación Sencilla**: Interfaz simple e intuitiva para explorar la wiki
