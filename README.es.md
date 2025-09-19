@@ -217,6 +217,11 @@ DeepWiki utiliza archivos de configuración JSON para gestionar varios aspectos 
    - Contiene filtros de archivos para excluir ciertos archivos y directorios
    - Define límites de tamaño de repositorio y reglas de procesamiento
 
+4. **`repository-providers.json`**: Configuración para coincidencia de proveedores de repositorio
+   - Define los proveedores de repositorio soportados (GitHub, GitLab, Bitbucket)
+   - Contiene patrones de URL para detección automática de proveedores
+   - Soporta coincidencia con comodines para despliegues de dominio personalizado
+
 Por defecto, estos archivos se encuentran en el directorio `api/config/`. Puedes personalizar su ubicación usando la variable de entorno `DEEPWIKI_CONFIG_DIR`.
 
 ### Selección de Modelos Personalizados para Proveedores de Servicios

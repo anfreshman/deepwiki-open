@@ -234,6 +234,11 @@ DeepWiki utilise des fichiers de configuration JSON pour gérer différents aspe
    - Contient des filtres de fichiers pour exclure certains fichiers et répertoires
    - Définit les limites de taille des dépôts et les règles de traitement
 
+4. **`repository-providers.json`** : Configuration de correspondance des fournisseurs de dépôts
+   - Définit les fournisseurs de dépôts pris en charge (GitHub, GitLab, Bitbucket)
+   - Contient des modèles d'URL pour la détection automatique des fournisseurs
+   - Prend en charge la correspondance par caractères génériques pour les déploiements de domaine personnalisé
+
 Par défaut, ces fichiers sont situés dans le répertoire `api/config/`. Vous pouvez personnaliser leur emplacement à l'aide de la variable d'environnement `DEEPWIKI_CONFIG_DIR`.
 
 ### Sélection de Modèles Personnalisés pour les Fournisseurs de Services

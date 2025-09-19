@@ -233,6 +233,11 @@ DeepWiki uses JSON configuration files to manage various aspects of the system:
    - Contains file filters to exclude certain files and directories
    - Defines repository size limits and processing rules
 
+4. **`repository-providers.json`**: Configuration for repository provider matching
+   - Defines supported repository providers (GitHub, GitLab, Bitbucket)
+   - Contains URL patterns for automatic provider detection
+   - Supports wildcard matching for custom domain deployments
+
 By default, these files are located in the `api/config/` directory. You can customize their location using the `DEEPWIKI_CONFIG_DIR` environment variable.
 
 ### Custom Model Selection for Service Providers

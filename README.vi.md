@@ -291,6 +291,11 @@ DeepWiki sử dụng các tệp cấu hình JSON để quản lý các khía c�
    - Chứa bộ lọc tệp để loại trừ một số tệp và thư mục nhất định
    - Xác định giới hạn kích thước repository và quy tắc xử lý
 
+4. **`repository-providers.json`**: Cấu hình khớp nhà cung cấp repository
+   - Xác định các nhà cung cấp repository được hỗ trợ (GitHub, GitLab, Bitbucket)
+   - Chứa các mẫu URL để tự động phát hiện nhà cung cấp
+   - Hỗ trợ khớp ký tự đại diện cho triển khai tên miền tùy chỉnh
+
 Mặc định, các tệp này nằm trong thư mục `api/config/`. Bạn có thể tùy chỉnh vị trí của chúng bằng biến môi trường `DEEPWIKI_CONFIG_DIR`.
 
 ### Lựa chọn mô hình tùy chỉnh cho nhà cung cấp dịch vụ

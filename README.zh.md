@@ -347,6 +347,11 @@ DeepWiki使用JSON配置文件管理系统的各个方面：
    - 包含排除特定文件和目录的文件过滤器
    - 定义仓库大小限制和处理规则
 
+4. **`repository-providers.json`**：仓库提供商匹配配置
+   - 定义支持的仓库提供商（GitHub、GitLab、Bitbucket）
+   - 包含用于自动提供商检测的URL模式
+   - 支持自定义域名部署的通配符匹配
+
 默认情况下，这些文件位于`api/config/`目录中。您可以使用`DEEPWIKI_CONFIG_DIR`环境变量自定义它们的位置。
 
 ### 面向服务提供商的自定义模型选择
